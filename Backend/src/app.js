@@ -63,7 +63,7 @@ app.get('/prueba-db', async (req, res) => {
     }
 });
 
-// Health check endpoint
+// 
 app.get('/api/health', (req, res) => {
     res.json({ status: 'ok', message: 'Servidor activo' });
 });
@@ -76,7 +76,7 @@ app.use('/api/asientos', seatRoutes);
 app.use('/api/tickets', ticketRoutes);
 app.use('/api/admin', authenticateToken, isAdmin, adminRoutes);
 
-// 404 handler
+// 404 error
 app.use((req, res) => {
     res.status(404).json({ error: 'Ruta no encontrada' });
 });

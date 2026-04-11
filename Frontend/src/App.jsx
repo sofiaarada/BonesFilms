@@ -9,7 +9,7 @@ import ValidarTiquete from './components/ValidarTiquete'
 import AdminDashboard from './components/AdminDashboard'
 import Login from './components/Login'
 
-const API = 'http://localhost:3500/api'
+const API = 'https://bonesfilms-production.up.railway.app/api'
 
 export default function App() {
   const [view, setView] = useState('cartelera')

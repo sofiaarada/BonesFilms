@@ -9,7 +9,7 @@ import ValidarTiquete from './components/ValidarTiquete'
 import AdminDashboard from './components/AdminDashboard'
 import Login from './components/Login'
 // API produccion
-const API = 'https://bonesfilms-production.up.railway.app/api'
+const API = 'https://bonesfilms-production.up.railway.app'
 
 
 export default function App() {

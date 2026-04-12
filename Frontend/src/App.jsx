@@ -8,13 +8,15 @@ import ComprarTiquetes from './components/ComprarTiquetes'
 import ValidarTiquete from './components/ValidarTiquete'
 import AdminDashboard from './components/AdminDashboard'
 import Login from './components/Login'
-
-const API = (
+// API produccion
+const API = 'https://bonesfilms-production.up.railway.app'
   import.meta.env.VITE_API_URL ||
   (window.location.hostname === 'localhost'
     ? 'http://localhost:3500/api'
     : 'https://bonesfilms-production.up.railway.app/api')
-).replace(/\/$/, '')
+replace(/\/$/, '')
+
+
 export default function App() {
   const [view, setView] = useState('cartelera')
   const [user, setUser] = useState(null)

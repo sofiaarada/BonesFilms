@@ -77,7 +77,7 @@ const handlePurchase = async () => {
         })
         setResult(res.data)        // ✅ primero guarda el resultado
         setSelectedSeats([])       // ✅ limpia selección
-        // ❌ elimina el loadSeats de aquí
+        
     } catch (err) {
         setMsg(`Error: ${err.response?.data?.error || err.message}`)
         setTimeout(() => setMsg(null), 5000)

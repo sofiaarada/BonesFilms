@@ -1,6 +1,8 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> d8ee16cbf965061d54d408f144be5648d6330b81
 
-/* ── VARIABLES ── */
 :root {
   --bg: #0a0a0a;
   --surface: #111111;
@@ -434,7 +436,7 @@ input, select, textarea { font-family: var(--font-body); }
   overflow: hidden;
 }
 
-/* ── SKELETON ── */
+
 @keyframes shimmer {
   0% { background-position: -400px 0; }
   100% { background-position: 400px 0; }
@@ -1274,7 +1276,7 @@ footer p {
   to { transform: rotate(360deg); }
 }
 
-/* ── RESPONSIVE ── */
+
 @media (max-width: 768px) {
   .navbar { padding: 0 20px; }
   .nav-links { display: none; }

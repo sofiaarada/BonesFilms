@@ -10,7 +10,7 @@ USE bonesfilms;
 
 -- Limpiar tablas existentes para asegurar compatibilidad con la nueva arquitectura
 SET FOREIGN_KEY_CHECKS = 0;
-DROP TABLE IF EXISTS tickets;6
+DROP TABLE IF EXISTS tickets;
 DROP TABLE IF EXISTS tiquetes;
 DROP TABLE IF EXISTS detalle_tiquete;
 DROP TABLE IF EXISTS asientos;

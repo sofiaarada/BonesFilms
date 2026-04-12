@@ -1,11 +1,17 @@
 const mysql = require('mysql2');
 require('dotenv').config();
 
+const dbHost = process.env.DB_HOST || process.env.MYSQLHOST || '127.0.0.1';
+const dbUser = process.env.DB_USER || process.env.MYSQLUSER || 'root';
+const dbPassword = process.env.DB_PASSWORD || process.env.MYSQLPASSWORD;
+const dbName = process.env.DB_NAME || process.env.MYSQLDATABASE;
+const dbPort = process.env.DB_PORT || process.env.MYSQLPORT || 3306;
+
 const config = {
-    host: process.env.DB_HOST || '127.0.0.1',
-    user: process.env.DB_USER || 'root',
-    database: process.env.DB_NAME,
-    port: process.env.DB_PORT || 3306,
+    host: dbHost,
+    user: dbUser,
+    database: dbName,
+    port: dbPort,
     waitForConnections: true,
     connectionLimit: 10,
     queueLimit: 0,
@@ -15,8 +21,8 @@ const config = {
 };
 
 // Solo agregar password si existe
-if (process.env.DB_PASSWORD) {
-    config.password = process.env.DB_PASSWORD;
+if (dbPassword) {
+    config.password = dbPassword;
 }
 
 const pool = mysql.createPool(config);

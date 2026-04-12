@@ -41,6 +41,14 @@ Los archivos compilados estarán en la carpeta `dist/`
 - npm o yarn
 - Backend en `http://localhost:3300`
 
+## Variables de entorno
+
+Crear `Frontend/.env` o configurar en tu hosting:
+
+```bash
+VITE_API_URL=https://tu-backend.com/api
+```
+
 ## 📱 Tecnologías
 
 - React 18

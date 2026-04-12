@@ -19,6 +19,8 @@ DB_USER=root
 DB_PASSWORD=
 DB_NAME=bonesfilms
 DB_PORT=3306
+FRONTEND_URL=https://tu-frontend.com
+CORS_ORIGINS=https://tu-frontend.com,https://preview-tu-frontend.com
 ```
 
 ## Base de datos

@@ -8,13 +8,13 @@ import ComprarTiquetes from './components/ComprarTiquetes'
 import ValidarTiquete from './components/ValidarTiquete'
 import AdminDashboard from './components/AdminDashboard'
 import Login from './components/Login'
-// API produccion
-const API = 'https://bonesfilms-production.up.railway.app'
+
+const API = (
   import.meta.env.VITE_API_URL ||
-  (window.location.hostname === 'localhost'
+  (import.meta.env.DEV
     ? 'http://localhost:3500/api'
     : 'https://bonesfilms-production.up.railway.app/api')
-replace(/\/$/, '')
+).replace(/\/$/, '')
 
 
 export default function App() {

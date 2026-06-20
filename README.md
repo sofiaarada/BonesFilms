@@ -1,9 +1,8 @@
-# 🎬 BONESFILMS - Sistema de Gestión de Cine Digital
+#  BONESFILMS - Sistema de Gestión de Cine Digital
 
 Sistema web para la gestión de una sala de cine: publicación de cartelera, programación de funciones, venta de tiquetes con código QR, validación de acceso y panel administrativo.
 
-## 📋 Descripción del Sistema
-
+##  Descripción del Sistema
 BONESFILMS es una aplicación web full-stack que digitaliza los procesos de una empresa de cine:
 
 - **Cartelera digital** con publicación automática de películas
@@ -13,7 +12,7 @@ BONESFILMS es una aplicación web full-stack que digitaliza los procesos de una 
 - **Validación de tiquetes** con estados: Válido, Usado, Inválido
 - **Panel administrativo** con total de ventas y ocupación de sala
 
-## 🏗️ Arquitectura
+##  Arquitectura
 
 ```
 BONESFILMS/
@@ -51,7 +50,7 @@ BONESFILMS/
 └── README.md
 ```
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 | Capa | Tecnología |
 |------|-----------|
@@ -61,7 +60,7 @@ BONESFILMS/
 | **QR** | qrcode (generación), UUID (códigos únicos) |
 | **Otros** | CORS, dotenv |
 
-## 📊 Modelo de Base de Datos
+##  Modelo de Base de Datos
 
 ```
 usuarios (id, nombre, email, telefono, documento)
@@ -122,7 +121,7 @@ tickets (id, usuarios_id FK, asientos_id FK, codigo, qr_code, valor_total, estad
 | GET | `/tickets/estadisticas` | Estadísticas de tickets |
 | GET | `/cartelera` | Cartelera activa |
 
-## 🚀 Instalación y Ejecución
+##  Instalación y Ejecución
 
 ### Requisitos previos
 - Node.js v18+
@@ -160,6 +159,6 @@ npm run dev
 ```
 La aplicación estará en `http://localhost:5173`
 
-## 👥 Equipo
+##  Equipo
 
 Desarrollado como proyecto de 4to trimestre — Análisis y Desarrollo de Software (SENA ADSO)
